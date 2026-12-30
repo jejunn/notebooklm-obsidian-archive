@@ -21,7 +21,7 @@ const markdownLicense = readFileSync(resolve(root, 'src/vendor/markdown-it/LICEN
 
 const HEADER = `// ==UserScript==
 // @name         nbm-archive
-// @version      0.1.5
+// @version      0.1.6
 // @description  Archive one NotebookLM conversation into an Obsidian vault note
 // @match        https://notebook.google.com/*
 // @inject-into  content
